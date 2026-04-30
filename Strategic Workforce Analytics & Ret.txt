@@ -1,0 +1,49 @@
+Strategic Workforce Analytics & Retention Dashboard
+Project Overview: Identifying and Quantifying Employee Attrition Risk
+📌 Executive Summary
+High employee turnover is a multi-million dollar problem for modern organizations. This project demonstrates a full-cycle data solution: discovering hidden attrition drivers using Python and developing an interactive Power BI dashboard to quantify financial risk. The analysis specifically identified that the combination of high overtime and lower-tier income creates a "burnout metric" that serves as the primary predictor for employee departure.
+
+🛠️ Tech Stack
+Data Analysis: Python (Pandas, NumPy)
+
+Data Visualization: Matplotlib, Seaborn, Power BI
+
+Business Intelligence: DAX (Data Analysis Expressions)
+
+Process Management: Business Requirements Documentation (BRD)
+
+🔍 Key Insights & Findings
+Baseline Attrition: The organization faced a 16.1% attrition rate (237 leavers out of 1,470 employees).
+
+The Overtime Factor: Employees working overtime are significantly more likely to quit than their counterparts.
+
+Financial Impact: Using an industry-standard 1.5x salary replacement multiplier, the total financial risk from attrition was quantified in the millions.
+
+Departmental Trends: The Research & Development department showed the highest volume of leavers, while Sales showed the highest percentage risk per capita.
+
+📊 Dashboard Features
+The interactive Power BI dashboard provides three levels of insight:
+
+Executive KPIs: Total Headcount, Attrition Rate, and Total Financial Loss.
+
+Root Cause Analysis: Dynamic filtering via an "Overtime" slicer to isolate the impact of burnout.
+
+Segmentation: Breakdown of attrition by Department to help HR target interventions effectively.
+
+🚀 Strategic Recommendations
+Based on the data, the following interventions were proposed:
+
+Targeted Overtime Caps: Review workload for employees earning <$5,000 monthly who consistently log overtime.
+
+Compensation Adjustments: Implementing a retention bonus for high-performing, low-income segments.
+
+Real-time Monitoring: Deploying the Power BI dashboard to department heads for proactive risk management.
+
+📁 Repository Structure
+Attrition_Analysis.ipynb: Python Jupyter Notebook containing the initial Exploratory Data Analysis (EDA).
+
+HR_Attrition_Data.csv: The dataset used for analysis.
+
+Strategic_Workforce_Dashboard.pbix: The Power BI file containing the final visualization.
+
+Project_Summary.pdf: A one-page executive report on the findings.
